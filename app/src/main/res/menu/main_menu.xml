@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Icon tampil di App Bar -->
+    <item
+        android:id="@+id/action_search"
+        android:title="Search"
+        android:icon="@drawable/search"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_favorite"
+        android:title="Favorite"
+        android:icon="@drawable/favorite"
+        app:showAsAction="ifRoom" />
+
+    <!-- Overflow menu (⋮) -->
+    <item
+        android:id="@+id/action_more"
+        android:title="More"
+        app:showAsAction="never">
+
+        <menu>
+            <item
+                android:id="@+id/menu_1"
+                android:title="Menu 1" />
+
+            <item
+                android:id="@+id/menu_2"
+                android:title="Menu 2" />
+
+            <item
+                android:id="@+id/menu_3"
+                android:title="Menu 3" />
+        </menu>
+
+    </item>
+
+</menu>
